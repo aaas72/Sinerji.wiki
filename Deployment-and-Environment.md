@@ -1,8 +1,12 @@
-# Ortam ve Dagitim
+# Ortam Değişkenleri ve Dağıtım
 
-## Ortam Degiskenleri
+Bu bölüm, projenin çalıştırma ortamını ve yayınlama yaklaşımını akademik raporlama düzeyinde özetler.
 
-### Backend (`server/.env`)
+## Ortam Değişkenleri
+
+### Arka Uç
+
+Konum: server/.env
 
 ```env
 DATABASE_URL="postgresql://user:password@localhost:5432/sinerji_db?schema=public"
@@ -12,15 +16,17 @@ PORT=5000
 NODE_ENV="production"
 ```
 
-### Frontend (`client/.env.local`)
+### Ön Yüz
+
+Konum: client/.env.local
 
 ```env
 NEXT_PUBLIC_API_URL="https://your-api-domain.com/api"
 ```
 
-## Projeyi Build Etme
+## Derleme ve Çalıştırma
 
-### Backend
+### Arka Uç
 
 ```bash
 cd server
@@ -29,7 +35,7 @@ npm run build
 npm run start
 ```
 
-### Frontend
+### Ön Yüz
 
 ```bash
 cd client
@@ -38,37 +44,30 @@ npm run build
 npm run start
 ```
 
-## Production Onerileri
+## Üretim Ortamı Önerileri
 
-- `JWT_SECRET` icin guclu bir deger kullanin.
-- Herkese acik CORS yerine izin verilen origin listesini tanimlayin.
-- Production ortaminda HTTPS kullanin.
-- `server/logs/` altindaki loglari izleyin.
-- Veritabani icin yedekleme stratejisi belirleyin.
+- JWT_SECRET için güçlü ve tahmin edilmesi zor bir değer kullanılmalıdır.
+- CORS politikası açık bırakılmamalı, izin verilen origin listesi sınırlandırılmalıdır.
+- Üretim ortamında HTTPS zorunlu tutulmalıdır.
+- Sunucu günlükleri düzenli izlenmeli ve arşivlenmelidir.
+- Veritabanı için düzenli yedekleme ve geri dönüş planı tanımlanmalıdır.
 
-## GitHub Wiki'ye Yayinlama
+## GitHub Viki Yayınlama Yöntemleri
 
-### Yontem 1: Arayuzden (En Hizlisi)
+### Yöntem 1: Web Arayüzü
 
-1. GitHub reposunda **Wiki** sekmesini acin.
-2. `Home` sayfasini olusturup `wiki/Home.md` icerigini yapistirin.
-3. Diger sayfalari su adlarla olusturun:
-   - `Getting-Started`
-   - `Architecture`
-   - `Backend-API`
-   - `Database-Schema`
-   - `Deployment-and-Environment`
-   - `Contributing`
+1. Depodaki Wiki sekmesi açılır.
+2. Home sayfasına Home.md içeriği eklenir.
+3. Diğer sayfalar ilgili dosya adları ile oluşturulur.
 
-### Yontem 2: Git ile
+### Yöntem 2: Git ile
 
 ```bash
 git clone https://github.com/<org>/<repo>.wiki.git
 cd <repo>.wiki
-# Bu projedeki wiki/ klasoru icerigini buraya kopyalayin
-# Home.md dosyasinin bulundugundan emin olun
+# wiki klasöründeki md dosyalarını buraya kopyalayın
 
 git add .
-git commit -m "Add initial project wiki"
+git commit -m "Update Turkish academic wiki"
 git push
 ```

@@ -1,95 +1,94 @@
-# API Referansi (Backend)
+# Arka Uç API Referansı
 
-Base URL:
+Bu bölüm, danışman hocamızın sistemin dışa açılan servis sözleşmesini doğrudan inceleyebilmesi amacıyla hazırlanmıştır.
+
+Temel adres:
 
 ```text
 http://localhost:5000/api
 ```
 
-Kimlik dogrulama:
+Kimlik doğrulama başlığı:
 
 ```http
 Authorization: Bearer <token>
 ```
 
-## Health
+## Sağlık Kontrolü
 
-- `GET /health` (`/api` disinda) uygulama ve veritabani sagligini kontrol eder.
+- GET /health
+	- api öneki olmadan çalışır
+	- uygulama ve veritabanı bağlantı durumunu döndürür
 
-## Auth
+## Kimlik Doğrulama Servisleri
 
-- `POST /api/auth/register`
-- `POST /api/auth/login`
+- POST /api/auth/register
+- POST /api/auth/login
 
-## Students
+## Öğrenci Servisleri
 
-(Tum endpointler token ile korunur)
+Bu grup token ile korunur.
 
-- `GET /api/students/task/:taskId/matches` (Company)
-- `GET /api/students/me` (Student)
-- `GET /api/students/me/stats` (Student)
-- `PATCH /api/students/me` (Student)
-- `POST /api/students/skills` (Student)
-- `DELETE /api/students/skills/:skillId` (Student)
+- GET /api/students/task/:taskId/matches (Company rolü)
+- GET /api/students/me (Student rolü)
+- GET /api/students/me/stats (Student rolü)
+- PATCH /api/students/me (Student rolü)
+- POST /api/students/skills (Student rolü)
+- DELETE /api/students/skills/:skillId (Student rolü)
 
-## Companies
+## Şirket Servisleri
 
-(Tum endpointler token ile korunur)
+Bu grup token ile korunur.
 
-- `GET /api/companies/me` (Company)
-- `GET /api/companies/me/stats` (Company)
-- `PATCH /api/companies/me` (Company)
-- `GET /api/companies/:id` (Giris yapmis kullanici)
+- GET /api/companies/me (Company rolü)
+- GET /api/companies/me/stats (Company rolü)
+- PATCH /api/companies/me (Company rolü)
+- GET /api/companies/:id (giriş yapmış kullanıcı)
 
-## Tasks
+## Görev Servisleri
 
-(Tum endpointler token ile korunur)
+Bu grup token ile korunur.
 
-- `GET /api/tasks/recommended` (Student)
-- `GET /api/tasks`
-- `GET /api/tasks/:taskId`
-- `GET /api/tasks/company/my-tasks` (Company)
-- `GET /api/tasks/company/:companyId`
-- `POST /api/tasks` (Company)
-- `PATCH /api/tasks/:taskId` (Company)
-- `DELETE /api/tasks/:taskId` (Company)
+- GET /api/tasks/recommended (Student rolü)
+- GET /api/tasks
+- GET /api/tasks/:taskId
+- GET /api/tasks/company/my-tasks (Company rolü)
+- GET /api/tasks/company/:companyId
+- POST /api/tasks (Company rolü)
+- PATCH /api/tasks/:taskId (Company rolü)
+- DELETE /api/tasks/:taskId (Company rolü)
 
-## Submissions
+## Başvuru Servisleri
 
-(Tum endpointler token ile korunur)
+Bu grup token ile korunur.
 
-- `POST /api/submissions/task/:taskId` (Student)
-- `GET /api/submissions/my` (Student)
-- `GET /api/submissions/task/:taskId` (Company)
-- `GET /api/submissions/:id` (Authenticated)
-- `PATCH /api/submissions/:id` (Company)
+- POST /api/submissions/task/:taskId (Student rolü)
+- GET /api/submissions/my (Student rolü)
+- GET /api/submissions/task/:taskId (Company rolü)
+- GET /api/submissions/:id (kimliği doğrulanmış kullanıcı)
+- PATCH /api/submissions/:id (Company rolü)
 
-## Reviews
+## Değerlendirme Servisleri
 
-(Tum endpointler token ile korunur)
+Bu grup token ile korunur.
 
-- `POST /api/reviews/submission/:submissionId` (Company)
-- `GET /api/reviews/submission/:submissionId` (Authenticated)
+- POST /api/reviews/submission/:submissionId (Company rolü)
+- GET /api/reviews/submission/:submissionId (kimliği doğrulanmış kullanıcı)
 
-## Recommendations
+## Tavsiye Servisleri
 
-(Tum endpointler token ile korunur)
+Bu grup token ile korunur.
 
-- `POST /api/recommendations` (Company)
-- `GET /api/recommendations/student/:studentId` (Authenticated)
+- POST /api/recommendations (Company rolü)
+- GET /api/recommendations/student/:studentId (kimliği doğrulanmış kullanıcı)
 
-## Skills
+## Beceri ve Rozet Servisleri
 
-- `GET /api/skills`
+- GET /api/skills
+- GET /api/badges
 
-## Badges
+## Postman Koleksiyonu
 
-- `GET /api/badges`
+Test amaçlı hazır koleksiyon dosyası:
 
-## Postman
-
-Hazir collection dosyasi:
-
-- `server/docs/postman_collection.json`
-
-Bu dosyayi Postman'a import ederek endpointleri hizli test edebilirsiniz.
+- server/docs/postman_collection.json

@@ -1,28 +1,30 @@
-# Projeye Katki
+# Katkı ve Geliştirme Süreci
 
-## Onerilen Workflow
+Bu bölüm, projeye yapılacak katkıların akademik kaliteyi koruyacak şekilde nasıl ilerletileceğini tanımlar.
 
-1. `main` dalindan yeni bir branch olusturun.
-2. Degisiklikleri mantiksal olarak ayirin (UI / API / DB).
-3. Yerel ortamda test edin (Client + Server).
-4. Acik ve net aciklamali bir Pull Request olusturun.
+## Önerilen Geliştirme Akışı
 
-## Kod Standartlari
+1. main dalından yeni bir çalışma dalı oluşturun.
+2. Değişiklikleri mantıksal kapsamlara ayırın: arayüz, servis, veritabanı.
+3. Yerel ortamda hem ön yüz hem arka uç doğrulaması yapın.
+4. Açıklayıcı başlık ve kapsam içeren bir Pull Request açın.
 
-- TypeScript odakli gelistirme.
-- Anlasilir dosya ve fonksiyon isimleri.
-- Katmanli mimariyi bozmama (Route/Controller/Service).
-- Projedeki mevcut yapi ve stil ile tutarlilik.
+## Kod Kalitesi İlkeleri
 
-## PR Oncesi Kontrol Listesi
+- TypeScript tabanlı geliştirme yaklaşımına bağlı kalınır.
+- Dosya ve fonksiyon adları anlamlı ve tutarlı olmalıdır.
+- Katmanlı mimari korunur; route, controller ve servis sorumlulukları karıştırılmaz.
+- Mevcut kod standardı ve proje düzeni bozulmadan ilerlenir.
 
-- Backend TypeScript hatasi vermeden calisiyor.
-- Frontend build aliyor ve yerelde aciliyor.
-- Yeni endpointler `Backend-API` sayfasinda dokumante edildi.
-- Prisma degisiklikleri `Database-Schema` sayfasina eklendi.
+## Pull Request Öncesi Kontrol
 
-## Dokumantasyon Icin Gelecek Iyilestirmeler
+- Arka uç tarafında TypeScript derleme hatası bulunmamalıdır.
+- Ön yüz başarıyla derlenmeli ve çalıştırılabilmelidir.
+- Yeni eklenen endpointler API referansına işlenmelidir.
+- Veri modeli değişiklikleri veritabanı şeması sayfasına yansıtılmalıdır.
 
-- Auth ve submission akislari icin sequence diagram ekleme.
-- RBAC matrix bolumu ekleme.
-- Her endpoint icin detayli request/response ornekleri ekleme.
+## Akademik İzlenebilirlik İçin Öneriler
+
+- Önemli mimari kararlar kısa teknik notlar halinde kayıt altına alınmalıdır.
+- Rol tabanlı erişim kararları değiştiğinde ilgili dokümantasyon eş zamanlı güncellenmelidir.
+- Yeni modüller için temel doğrulama senaryoları ve beklenen çıktılar belirtilmelidir.

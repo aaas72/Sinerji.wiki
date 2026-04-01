@@ -1,28 +1,34 @@
-# Sinerji Wiki
+# Sinerji Proje Vikisi
 
-**Sinerji** proje dokumantasyonuna hos geldiniz.
+Sinerji projesinin resmi teknik dokümantasyonuna hoş geldiniz.
 
-Sinerji, ogrencileri ve sirketleri gercek dunyadaki gorevler uzerinden bir araya getiren; beceri eslestirme ve coklu rol (Student / Company / Admin) destegi sunan bir platformdur.
+Bu viki, özellikle projeyi akademik açıdan değerlendirecek danışman hocamızın hızlı ve sistematik inceleme yapabilmesi için hazırlanmıştır. İçerik; mimari kararları, teknik bileşenleri, veri modelini, API yapısını ve çalışma adımlarını açık biçimde sunar.
 
-## Sayfa Dizini
+## İçindekiler
 
-- [Hizli Baslangic](Getting-Started)
+- [Hızlı Başlangıç](Getting-Started)
 - [Sistem Mimarisi](Architecture)
-- [API Referansi (Backend)](Backend-API)
-- [Veritabani Semasi (Prisma)](Database-Schema)
-- [Ortam ve Dagitim](Deployment-and-Environment)
-- [Projeye Katki](Contributing)
+- [Arka Uç API Referansı](Backend-API)
+- [Veritabanı Şeması](Database-Schema)
+- [Ortam Değişkenleri ve Dağıtım](Deployment-and-Environment)
+- [Katkı ve Geliştirme Süreci](Contributing)
 
-## Kisa Ozet
+## Projenin Kısa Tanımı
 
-- Monorepo yapisi su bolumlerden olusur:
-  - `client/`: Next.js + React + TypeScript arayuzu
-  - `server/`: Express + TypeScript + Prisma ile API
-  - `tests/`: Ayrik test dosyalari
-- Veritabani: PostgreSQL
+Sinerji; öğrenciler ile şirketleri gerçek görevler üzerinden bir araya getiren, rol tabanlı erişim ve beceri odaklı eşleştirme yaklaşımı içeren bir yazılım ekosistemidir.
 
-## Bu Wiki Kimler Icin?
+Temel teknik yapı:
 
-- Projeyi yerelde calistirmak isteyen yeni gelistiriciler.
-- Mimariyi ve endpoint yapisini anlamak isteyen Backend/Frontend gelistiriciler.
-- Veri modeli ve API yapisini hizli ozetle incelemek isteyen teknik gozlemciler.
+- `client/`: Next.js, React ve TypeScript tabanlı kullanıcı arayüzü
+- `server/`: Express, TypeScript ve Prisma tabanlı servis katmanı
+- `tests/`: Ayrı test dosyaları
+- Veritabanı: PostgreSQL
+
+## Akademik İnceleme Kapsamı
+
+Bu dokümantasyon aşağıdaki başlıklarda değerlendirme yapılmasını kolaylaştırır:
+
+- Yazılım mimarisi ve katmanlı yapı tutarlılığı
+- Rol tabanlı yetkilendirme ve güvenlik yaklaşımı
+- Veri modelinin normalizasyonu ve ilişki kurgusu
+- API tasarımının okunabilirlik ve sürdürülebilirlik düzeyi

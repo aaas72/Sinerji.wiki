@@ -1,62 +1,68 @@
-# Veritabani Semasi (Prisma)
+# Veritabanı Şeması
 
-Veritabani: PostgreSQL
-ORM: Prisma
+Veritabanı yönetim sistemi: PostgreSQL
+ORM aracı: Prisma
 
-## Temel Varliklar
+Bu bölüm, projenin veri modelini akademik inceleme için özetlemektedir.
 
-- `User`
-  - Temel alanlar: `email`, `password_hash`, `role`
-  - Tek bir profile baglanir: StudentProfile veya CompanyProfile.
+## Temel Varlıklar
 
-- `StudentProfile`
-  - Ogrenci bilgileri: `full_name`, `university`, sosyal baglantilar, uygunluk vb.
-  - Iliskiler: Skills, Submissions, Recommendations.
+- User
+  - Alanlar: email, password_hash, role
+  - Tekil profil ilişkisi: StudentProfile veya CompanyProfile
 
-- `CompanyProfile`
-  - Sirket bilgileri: `company_name`, `website_url`, `industry` vb.
-  - Iliskiler: Tasks, yazilan Recommendations.
+- StudentProfile
+  - Öğrenciye ait kişisel ve akademik alanlar
+  - İlişkiler: beceriler, başvurular, tavsiyeler
 
-- `Skill`
-  - Benzersiz beceri adi.
+- CompanyProfile
+  - Şirkete ait tanımlayıcı alanlar
+  - İlişkiler: görevler, yazılan tavsiyeler
 
-- `StudentSkill`
-  - Ogrenci ile beceri arasinda N:N iliski tablosu.
-  - `category` ve `level` alanlari vardir.
+- Skill
+  - Benzersiz beceri adı
 
-- `Task`
-  - Sirketin olusturdugu gorev; `reward_type`, `deadline`, `work_type` gibi alanlar icerir.
+- StudentSkill
+  - Öğrenci ve beceri arasındaki çoktan çoğa ilişki
+  - Ek alanlar: category, level
 
-- `TaskSkill`
-  - Task ile Skill arasinda iliski tablosu (`level`, `is_required`).
+- Task
+  - Şirket tarafından oluşturulan görev kaydı
+  - Ödül türü, son tarih, çalışma biçimi gibi alanlar içerir
 
-- `Submission`
-  - Ogrencinin goreve basvurusu; durum, icerik ve `ai_match_score` gibi alanlari tutar.
+- TaskSkill
+  - Görev ve beceri arasındaki ilişki
+  - Ek alanlar: level, is_required, years_of_experience
 
-- `Review`
-  - Submission degerlendirmesi (`rating`, `feedback`).
+- Submission
+  - Öğrencinin göreve yaptığı başvuru
+  - Durum, içerik, tahmini bütçe ve ai_match_score alanlarını içerir
 
-- `Badge`
-  - Degerlendirme sonrasi verilebilen rozet.
+- Review
+  - Başvurunun değerlendirme kaydı
+  - Alanlar: rating, feedback
 
-- `AwardedBadge`
-  - Review ile Badge arasindaki baglanti tablosu.
+- Badge
+  - Başarı veya değerlendirme sonrası atanabilen rozet
 
-- `Recommendation`
-  - Sirketin ogrenci icin yazdigi tavsiye.
+- AwardedBadge
+  - Review ile Badge arasındaki ilişki tablosu
 
-## Iliski Ozeti
+- Recommendation
+  - Şirketin öğrenciye yazdığı tavsiye kaydı
 
-- User 1:1 StudentProfile veya CompanyProfile.
-- StudentProfile N:M Skill (`StudentSkill` ile).
-- CompanyProfile 1:N Task.
-- Task N:M Skill (`TaskSkill` ile).
-- Task 1:N Submission.
-- Submission 1:1 Review.
-- Review N:M Badge (`AwardedBadge` ile).
-- CompanyProfile 1:N Recommendation ve StudentProfile 1:N Recommendation.
+## İlişki Özeti
 
-## Yarali Prisma Komutlari
+- User ile StudentProfile veya CompanyProfile arasında bire bir ilişki
+- StudentProfile ile Skill arasında çoktan çoğa ilişki (StudentSkill üzerinden)
+- CompanyProfile ile Task arasında bire çok ilişki
+- Task ile Skill arasında çoktan çoğa ilişki (TaskSkill üzerinden)
+- Task ile Submission arasında bire çok ilişki
+- Submission ile Review arasında bire bir ilişki
+- Review ile Badge arasında çoktan çoğa ilişki (AwardedBadge üzerinden)
+- CompanyProfile ve StudentProfile tarafında Recommendation ile bire çok ilişki
+
+## Prisma Komutları
 
 ```bash
 npx prisma generate

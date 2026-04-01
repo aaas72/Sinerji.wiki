@@ -1,52 +1,51 @@
 # Sistem Mimarisi
 
-## Genel Bakis
+## Genel Mimari Yaklaşım
 
-Proje, frontend (Client) ve backend (Server) katmanlarini net ayiran bir Monorepo mimarisiyle kurulmustur.
+Sinerji, istemci ve sunucu sorumluluklarını birbirinden ayıran monorepo yaklaşımı ile geliştirilmiştir. Bu tercih; bakım kolaylığı, ölçeklenebilirlik ve akademik olarak izlenebilir bir yapı sağlamaktadır.
 
-- `client/`: Next.js App Router + React + TypeScript
-- `server/`: Express + TypeScript + Prisma ORM
-- `tests/`: Bagimsiz test alani
+- client: Next.js App Router, React, TypeScript
+- server: Express, TypeScript, Prisma ORM
+- tests: ayrık test alanı
 
-## Istek Akisi
+## İstek Yaşam Döngüsü
 
-1. Kullanici `client/` tarafinda arayuzle etkilesime girer.
-2. Frontend, `NEXT_PUBLIC_API_URL` uzerinden API cagrisi yapar.
-3. Sunucu istegi middleware zincirinden gecirir (guvenlik, logging, auth).
-4. Controller katmani is mantigini calistirir.
-5. Service/Prisma katmani PostgreSQL ile iletisim kurar.
-6. Sonuc frontend'e geri doner.
+1. Kullanıcı ön yüzde etkileşim başlatır.
+2. Ön yüz, yapılandırılmış API adresi üzerinden arka uca istek gönderir.
+3. Sunucu, isteği güvenlik ve kimlik doğrulama middleware katmanlarından geçirir.
+4. Controller katmanı iş kurallarını uygular.
+5. Prisma üzerinden PostgreSQL ile veri erişimi gerçekleştirilir.
+6. Sonuç istemciye standartlaştırılmış yanıt olarak döner.
 
-## Backend Katmanlari
+## Arka Uç Katmanları
 
-- Routes: Endpoint tanimlari ve middleware baglantilari.
+- Routes: endpoint tanımları ve middleware zinciri
 - Middlewares:
-  - `protect`: Bearer token dogrulamasi.
-  - `restrictTo`: Role gore yetkilendirme.
-  - `errorHandler`: Merkezilesmis hata yonetimi.
-- Controllers: Use-case uygulamalari.
-- Prisma: ORM ve veri modeli katmani.
+  - protect: Bearer token doğrulaması
+  - restrictTo: rol tabanlı erişim kontrolü
+  - errorHandler: merkezi hata yönetimi
+- Controllers: iş mantığı uygulamaları
+- Prisma: veri erişim ve modelleme katmanı
 
-## Frontend Katmanlari
+## Ön Yüz Katmanları
 
-- App Router (`client/app`):
-  - `(auth)`: Giris ve kayit sayfalari.
-  - `(main)`: Uygulamanin ana akisi.
-- Components:
-  - `components/layout`: Yapisal layout bilesenleri.
-  - `components/ui`: Tekrar kullanilabilir UI bilesenleri.
-- Services:
-  - `services/api.ts` ve diger service dosyalari ile API iletisimi.
-- Hooks ve Context:
-  - `hooks/useAuth.ts`, `context/ToastContext.tsx` vb.
+- App Router yapısı:
+  - auth grubu: giriş ve kayıt ekranları
+  - main grubu: sistemin ana kullanım akışları
+- Bileşen yapısı:
+  - components/layout: yapısal düzen bileşenleri
+  - components/ui: tekrar kullanılabilir arayüz bileşenleri
+- Servis katmanı:
+  - services altındaki dosyalar ile API iletişimi
+- Durum ve yardımcı mekanizmalar:
+  - hooks ve context bileşenleri
 
-## Roller ve Yetkiler
+## Rol Modeli
 
-- Student: Profil ve beceri yonetimi, gorevlere basvuru (submission).
-- Company: Sirket profili, gorev olusturma, submission degerlendirme.
-- Admin: Frontend yapisinda mevcut; backend yetkileri aktif route'lara baglidir.
+- Student: profil yönetimi, beceri tanımlama, görevlere başvuru
+- Company: şirket profili yönetimi, görev oluşturma, başvuru değerlendirme
+- Admin: arayüzde yer alan yönetim alanları; arka uçta etkinleştirilen route yetkilerine bağlıdır
 
-## Gelistirme Notu
+## Akademik Değerlendirme Notu
 
-Yeni bir ozellik eklerken katman ayrimini korumaniz onerilir:
-- Route + Controller + Service (gerektiginde) + Type + Client Service + UI.
+Katmanlı yapı; sorumlulukların ayrışmasını, kodun test edilebilirliğini ve değişikliklerin izlenebilirliğini artırmaktadır. Bu, dönem projesi değerlendirme kriterleri açısından sürdürülebilir bir teknik temel sunar.
