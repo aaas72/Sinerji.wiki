@@ -198,7 +198,8 @@ Sistem, monorepo yaklaşımıyla istemci ve sunucu katmanlarına ayrılmıştır
 - Arka uç: Express tabanlı REST API.
 - Veri katmanı: PostgreSQL + Prisma ORM.
 
-[Sistem Mimarisi Diyagramı burada yer alacak]
+<img width="2939" alt="GenelMimari3" src="https://github.com/user-attachments/assets/ce6489a2-6fa5-4ab5-ba0c-7088db560322" />
+
 
 <details>
 <summary>Arka Uç Katmanları</summary>
