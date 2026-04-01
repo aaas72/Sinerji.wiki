@@ -16,6 +16,12 @@ Bu klasör, Sinerji Wiki içinde kullanılacak görselleri düzenli biçimde sak
 - `assets/matching/`  
   Beceri eşleştirme, skor hesaplama ve karar destek ekranları.
 
+- `assets/uml/use-case/`  
+  Kullanıcı rolleri ve sistem kullanım senaryoları.
+
+- `assets/uml/sequence/`  
+  İş akışı ve etkileşim sıraları (Sequence Diagram).
+
 ## Dosya Adlandırma Kuralı
 
 - Küçük harf kullanın.
@@ -28,6 +34,9 @@ Bu klasör, Sinerji Wiki içinde kullanılacak görselleri düzenli biçimde sak
 - `er-diagram.png`
 - `auth-flow.png`
 - `matching-modal.png`
+- `use-case-diagram.png`
+- `task-submission-sequence-diagram.png`
+- `matching-modal-sequence-diagram.png`
 
 ## Wiki İçinde Kullanım Örnekleri
 
@@ -37,4 +46,12 @@ Bu klasör, Sinerji Wiki içinde kullanılacak görselleri düzenli biçimde sak
 
 ```html
 <img src="assets/erd/er-diagram.png" alt="ER Diyagramı" width="900">
+```
+
+```md
+![Kullanım Senaryoları](assets/uml/use-case/use-case-diagram.png)
+```
+
+```md
+![Başvuru Süreci](assets/uml/sequence/task-submission-sequence-diagram.png)
 ```
