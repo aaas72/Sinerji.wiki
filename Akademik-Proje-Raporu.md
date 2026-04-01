@@ -65,7 +65,8 @@ Bu rapor, danışman incelemesini kolaylaştıracak şekilde proje yaşam döng�
 
 # 5. Problem Tanımı ve Önemi (Problem Statement and Significance)
 
-## 5.1 Problem Tanımı
+<details>
+<summary>5.1 Problem Tanımı</summary>
 
 Mevcut staj ve görev eşleştirme süreçlerinde aşağıdaki temel sorunlar gözlenmektedir:
 
@@ -74,7 +75,10 @@ Mevcut staj ve görev eşleştirme süreçlerinde aşağıdaki temel sorunlar g�
 - Şirketlerin yüksek başvuru hacmi içinde uygun adayları hızlı ayıklayamaması.
 - Öğrencilerin profil yeterliliği tamamlanmadan başvuru yapması nedeniyle kalite düşüşü.
 
-## 5.2 Önemi
+</details>
+
+<details>
+<summary>5.2 Önemi</summary>
 
 Bu sorunların çözümü aşağıdaki katkıları sağlar:
 
@@ -82,15 +86,21 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 - Şirketler için daha isabetli aday seçimi ve zaman tasarrufu.
 - Akademik açıdan rol tabanlı, veri odaklı ve genişlemeye uygun bir yazılım mimarisi örneği.
 
+</details>
+
 ---
 
 # 6. Amaçlar ve Hedefler (Objectives and Goals)
 
-## 6.1 Genel Amaç
+<details>
+<summary>6.1 Genel Amaç</summary>
 
 Öğrenci-şirket etkileşimini görev tabanlı ve beceri odaklı biçimde yöneten, çoklu rol destekli ve genişletilebilir bir web platformu geliştirmek.
 
-## 6.2 Özel Hedefler
+</details>
+
+<details>
+<summary>6.2 Özel Hedefler</summary>
 
 1. Öğrenci ve şirket rollerine uygun güvenli kimlik doğrulama ve yetkilendirme sağlamak.
 2. Görev oluşturma, listeleme, başvuru ve değerlendirme süreçlerini uçtan uca dijitalleştirmek.
@@ -98,18 +108,24 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 4. Şirket tarafında karar destekleyici bir inceleme deneyimi sunmak.
 5. Gelecekte veri odaklı iyileştirmelere açık bir altyapı kurmak.
 
-## 6.3 Başarı Ölçütleri
+</details>
+
+<details>
+<summary>6.3 Başarı Ölçütleri</summary>
 
 - Temel rol akışlarının hatasız çalışması.
 - Görev-başvuru döngüsünün tamamlanabilir olması.
 - Eşleştirme skorunun sistem genelinde tutarlı şekilde üretilmesi.
 - Dokümantasyon ve kod yapısının danışman denetimine uygun olması.
 
+</details>
+
 ---
 
 # 7. Kapsam ve Sınırlamalar (Scope and Limitations)
 
-## 7.1 Kapsam Dahili
+<details>
+<summary>7.1 Kapsam Dahili</summary>
 
 - Rol tabanlı kullanıcı yönetimi (Student, Company).
 - Öğrenci profil ve beceri yönetimi.
@@ -118,24 +134,33 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 - Temel beceri eşleştirme ve skor üretimi.
 - Tavsiye mekanizması (recommendation) için temel altyapı.
 
-## 7.2 Kapsam Dışı / Ertelenen Konular
+</details>
+
+<details>
+<summary>7.2 Kapsam Dışı / Ertelenen Konular</summary>
 
 - Gelişmiş makine öğrenmesi tabanlı öneri modeli.
 - Çok dilli arayüz ve kapsamlı uluslararasılaştırma.
 - Mobil uygulama istemcisi.
 - Gelişmiş analitik ve raporlama panelleri.
 
-## 7.3 Mevcut Sınırlamalar
+</details>
+
+<details>
+<summary>7.3 Mevcut Sınırlamalar</summary>
 
 - Eşleştirme algoritmasının bazı modüllerde sadeleştirilmiş uygulanması.
 - Bazı karar destek bileşenlerinin kullanıcı arayüzünde henüz tamamlanmamış olması.
 - Test kapsamının geliştirme süreci ilerledikçe genişletilmesi gerekliliği.
 
+</details>
+
 ---
 
 # 8. Gereksinim Analizi (Requirements Analysis – Functional and Non-Functional Requirements)
 
-## 8.1 Fonksiyonel Gereksinimler
+<details>
+<summary>8.1 Fonksiyonel Gereksinimler</summary>
 
 ### 8.1.1 Kimlik ve Erişim
 
@@ -164,7 +189,10 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 - Başvurularda AI uyum skorunun hesaplanması.
 - Şirket ekranında başvuruların skora göre sıralanması.
 
-## 8.2 Fonksiyonel Olmayan Gereksinimler
+</details>
+
+<details>
+<summary>8.2 Fonksiyonel Olmayan Gereksinimler</summary>
 
 - Güvenlik: JWT tabanlı kimlik doğrulama, rol bazlı erişim kontrolü.
 - Kullanılabilirlik: Basit ve rol odaklı kullanıcı akışları.
@@ -172,11 +200,16 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 - Performans: Listeleme ve sıralama işlemlerinde kabul edilebilir yanıt süreleri.
 - Genişletilebilirlik: Yeni rol, modül ve puanlama kurallarının eklenebilir olması.
 
-## 8.3 Veri ve Doğrulama Gereksinimleri
+</details>
+
+<details>
+<summary>8.3 Veri ve Doğrulama Gereksinimleri</summary>
 
 - Zorunlu alanlar için sunucu tarafı doğrulama.
 - Profil tamamlama kriterleri sağlanmadan kritik işlemlerin engellenmesi.
 - Tutarlılık için ilişkisel veri modelinin korunması.
+
+</details>
 
 ---
 
@@ -195,19 +228,25 @@ Sistem, monorepo yaklaşımıyla istemci ve sunucu katmanlarına ayrılmıştır
 
 ## 9.2 Katmanlı Tasarım
 
-### 9.2.1 Arka Uç Katmanları
+<details>
+<summary>9.2.1 Arka Uç Katmanları</summary>
 
 - Routes: Endpoint ve middleware zinciri.
 - Controllers: İstek-karşılama ve iş akışı yönlendirme.
 - Services: İş kuralları ve veri erişim koordinasyonu.
 - Prisma katmanı: Kalıcı veri işlemleri.
 
-### 9.2.2 Ön Yüz Katmanları
+</details>
+
+<details>
+<summary>9.2.2 Ön Yüz Katmanları</summary>
 
 - Sayfa katmanı (App Router).
 - Ortak UI bileşenleri.
 - Servis katmanı ile API istemcisi.
 - Durum yönetimi ve kullanıcı geri bildirim mekanizmaları.
+
+</details>
 
 ## 9.3 Veri Modeli Özeti
 
@@ -227,11 +266,14 @@ Temel varlıklar:
 
 [ER Diyagramı burada yer alacak]
 
-## 9.4 Güvenlik Tasarımı
+<details>
+<summary>9.4 Güvenlik Tasarımı</summary>
 
 - JWT token doğrulaması.
 - Rol tabanlı erişim kısıtları.
 - Sunucu tarafı doğrulama ve merkezi hata yönetimi.
+
+</details>
 
 [Yetkilendirme Akış Diyagramı burada yer alacak]
 
@@ -239,7 +281,8 @@ Temel varlıklar:
 
 # 10. Kullanılan Teknolojiler ve Araçlar (Technologies and Tools / Tech Stack)
 
-## 10.1 Ön Yüz Teknolojileri
+<details>
+<summary>10.1 Ön Yüz Teknolojileri</summary>
 
 - Next.js
 - React
@@ -248,7 +291,10 @@ Temel varlıklar:
 - React Hook Form
 - Zod
 
-## 10.2 Arka Uç Teknolojileri
+</details>
+
+<details>
+<summary>10.2 Arka Uç Teknolojileri</summary>
 
 - Node.js
 - Express
@@ -257,14 +303,20 @@ Temel varlıklar:
 - PostgreSQL
 - JWT tabanlı kimlik yönetimi
 
-## 10.3 Geliştirme Araçları
+</details>
+
+<details>
+<summary>10.3 Geliştirme Araçları</summary>
 
 - Git ve GitHub
 - Postman
 - ESLint
 - Nodemon
 
-## 10.4 Teknoloji Seçim Gerekçesi
+</details>
+
+<details>
+<summary>10.4 Teknoloji Seçim Gerekçesi</summary>
 
 | Teknoloji | Seçim Gerekçesi |
 |---|---|
@@ -274,11 +326,14 @@ Temel varlıklar:
 | PostgreSQL | Güçlü ilişkisel modelleme ve veri bütünlüğü |
 | TypeScript | Tip güvenliği, bakım kolaylığı ve hata azaltma |
 
+</details>
+
 ---
 
 # 11. Kullanıcı Rolleri ve Özellikler (User Roles and Features – current and planned)
 
-## 11.1 Student Rolü
+<details>
+<summary>11.1 Student Rolü</summary>
 
 ### Mevcut Özellikler
 
@@ -293,7 +348,10 @@ Temel varlıklar:
 - Profil güçlendirme önerileri
 - Başvuru kalite puanı geri bildirimi
 
-## 11.2 Company Rolü
+</details>
+
+<details>
+<summary>11.2 Company Rolü</summary>
 
 ### Mevcut Özellikler
 
@@ -308,7 +366,10 @@ Temel varlıklar:
 - Karar destekli gelişmiş aday inceleme akışı
 - Onay sonrası entegre tavsiye oluşturma deneyimi
 
-## 11.3 Admin Rolü
+</details>
+
+<details>
+<summary>11.3 Admin Rolü</summary>
 
 ### Mevcut Durum
 
@@ -321,11 +382,14 @@ Temel varlıklar:
 - Sistem ayarları ve raporlama
 - Moderasyon araçları
 
+</details>
+
 ---
 
 # 12. Mevcut Geliştirme Durumu ve İlerleme (Current Development Status and Progress)
 
-## 12.1 Tamamlanan Ana Bileşenler
+<details>
+<summary>12.1 Tamamlanan Ana Bileşenler</summary>
 
 - Kimlik doğrulama ve rol tabanlı koruma
 - Öğrenci ve şirket profil yönetimi
@@ -334,19 +398,28 @@ Temel varlıklar:
 - AI uyum skorunun başvuruya yansıtılması
 - Temel teknik dokümantasyon ve viki altyapısı
 
-## 12.2 Devam Eden Bileşenler
+</details>
+
+<details>
+<summary>12.2 Devam Eden Bileşenler</summary>
 
 - Eşleştirme modülünün tüm uçlarda tek motorla tutarlı hale getirilmesi
 - Şirket tarafı karar destek modali
 - Tavsiye akışının onay sürecine daha sıkı entegrasyonu
 
-## 12.3 Teknik Borç ve İyileştirme Alanları
+</details>
+
+<details>
+<summary>12.3 Teknik Borç ve İyileştirme Alanları</summary>
 
 - Eşleştirme hesabında tekrar eden kodun merkezileştirilmesi
 - Test kapsamının artırılması
 - Hata mesajlarının rol ve senaryo bazında standartlaştırılması
 
-## 12.4 İlerleme Özeti
+</details>
+
+<details>
+<summary>12.4 İlerleme Özeti</summary>
 
 | Alan | Durum | Not |
 |---|---|---|
@@ -356,30 +429,42 @@ Temel varlıklar:
 | Eşleştirme Modülü | Kısmen tamamlandı | Tutarlılık ve açıklanabilirlik çalışmaları sürüyor |
 | Akademik Dokümantasyon | İlerledi | Yol haritası odaklı güncellemeler yapılacak |
 
+</details>
+
 ---
 
 # 13. Gelecek Çalışmalar ve Yol Haritası (Future Work and Roadmap)
 
-## 13.1 Kısa Vadeli Hedefler (1–3 Hafta)
+<details>
+<summary>13.1 Kısa Vadeli Hedefler (1–3 Hafta)</summary>
 
 1. Eşleştirme hesaplamasını tek servis altında toplamak.
 2. Şirket başvuru ekranına eşleştirme açıklama modali eklemek.
 3. AI skorunu etkileyen metrikleri görünür ve doğrulanabilir yapmak.
 4. En kritik akışlar için birim ve entegrasyon testlerini artırmak.
 
-## 13.2 Orta Vadeli Hedefler (1–2 Ay)
+</details>
+
+<details>
+<summary>13.2 Orta Vadeli Hedefler (1–2 Ay)</summary>
 
 1. Tavsiye sürecini onay akışıyla bütünleştirmek.
 2. Öğrenci tarafında profil iyileştirme öneri sistemi geliştirmek.
 3. Yönetim (admin) modülünü temel denetim işlevleriyle etkinleştirmek.
 
-## 13.3 Uzun Vadeli Hedefler
+</details>
+
+<details>
+<summary>13.3 Uzun Vadeli Hedefler</summary>
 
 1. Veri odaklı gelişmiş öneri/eşleştirme modeli.
 2. Ölçeklenebilirlik için performans optimizasyonları.
 3. Akademik çıktı olarak karşılaştırmalı metrik analizi ve sonuç raporlaması.
 
-## 13.4 Yol Haritası Tablosu
+</details>
+
+<details>
+<summary>13.4 Yol Haritası Tablosu</summary>
 
 | Dönem | Hedef | Beklenen Çıktı |
 |---|---|---|
@@ -387,6 +472,8 @@ Temel varlıklar:
 | Sprint 2 | Şirket inceleme modali | Açıklanabilir karar desteği |
 | Sprint 3 | Test ve kalite iyileştirme | Daha güvenilir sürüm |
 | Sprint 4 | Admin ve raporlama temeli | Genişletilebilir yönetim altyapısı |
+
+</details>
 
 ---
 
