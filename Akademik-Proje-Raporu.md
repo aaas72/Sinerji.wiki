@@ -1,0 +1,411 @@
+# 1. Kapak / Başlık Sayfası
+
+## Proje Adı
+Sinerji
+
+## Belge Türü
+Lisans Bitirme Projesi Teknik Dokümantasyon ve İlerleme Raporu
+
+## Hazırlayan
+[Öğrenci Ad Soyad]
+
+## Danışman
+[Danışman Ünvan Ad Soyad]
+
+## Bölüm / Fakülte
+[Bölüm Adı] / [Fakülte Adı]
+
+## Üniversite
+[Üniversite Adı]
+
+## Tarih
+Nisan 2026
+
+---
+
+# 2. Özet (Abstract)
+
+Sinerji, öğrencileri ve şirketleri gerçek dünyadaki görevler üzerinden bir araya getiren; beceri eşleştirme ve çoklu rol (Student / Company / Admin) desteği sunan bir platformdur.
+
+Bu doküman, lisans bitirme projesi kapsamında geliştirilen Sinerji platformunun teknik ve akademik değerlendirme sürecini desteklemek amacıyla hazırlanmıştır. Dokümanda projenin problem alanı, amaçları, kapsamı, gereksinimleri, sistem mimarisi, kullanılan teknolojiler, mevcut geliştirme durumu ve gelecek yol haritası bütüncül bir çerçevede sunulmaktadır.
+
+Proje halen aktif geliştirme aşamasındadır. Bu nedenle belge; tamamlanan işlevleri, doğrulanan mimari kararları ve henüz geliştirilmekte olan modülleri ayrıştırarak danışman değerlendirmesine açık, izlenebilir bir ilerleme görünümü sağlamayı hedefler.
+
+---
+
+# 3. İçindekiler (Table of Contents)
+
+1. Kapak / Başlık Sayfası  
+2. Özet (Abstract)  
+3. İçindekiler (Table of Contents)  
+4. Giriş (Introduction)  
+5. Problem Tanımı ve Önemi (Problem Statement and Significance)  
+6. Amaçlar ve Hedefler (Objectives and Goals)  
+7. Kapsam ve Sınırlamalar (Scope and Limitations)  
+8. Gereksinim Analizi (Requirements Analysis – Functional and Non-Functional Requirements)  
+9. Sistem Tasarımı ve Mimarisi (System Design and Architecture)  
+10. Kullanılan Teknolojiler ve Araçlar (Technologies and Tools / Tech Stack)  
+11. Kullanıcı Rolleri ve Özellikler (User Roles and Features – current and planned)  
+12. Mevcut Geliştirme Durumu ve İlerleme (Current Development Status and Progress)  
+13. Gelecek Çalışmalar ve Yol Haritası (Future Work and Roadmap)  
+14. Sonuç (Conclusion)  
+15. Kaynakça (References)
+
+---
+
+# 4. Giriş (Introduction)
+
+Dijital dönüşümün hızlanmasıyla birlikte öğrencilerin gerçek proje deneyimi edinmesi ve şirketlerin doğru adaylara erişmesi kritik bir ihtiyaç haline gelmiştir. Geleneksel başvuru süreçlerinde özgeçmiş tabanlı değerlendirme, beceri uyumu ve görev gereksinimleri açısından çoğu zaman yetersiz kalmaktadır.
+
+Sinerji projesi, bu boşluğu kapatmak üzere görev temelli bir etkileşim modeli sunar. Platform; öğrenci profilleri, şirket görev ilanları, başvuru yönetimi, beceri eşleştirme ve değerlendirme mekanizmalarını tek bir sistemde birleştirerek hem teknik hem operasyonel verimlilik sağlamayı amaçlar.
+
+Bu rapor, danışman incelemesini kolaylaştıracak şekilde proje yaşam döngüsünün mevcut durumunu ve sonraki adımlarını sistematik olarak belgelendirir.
+
+---
+
+# 5. Problem Tanımı ve Önemi (Problem Statement and Significance)
+
+## 5.1 Problem Tanımı
+
+Mevcut staj ve görev eşleştirme süreçlerinde aşağıdaki temel sorunlar gözlenmektedir:
+
+- Aday değerlendirmesinin çoğunlukla statik özgeçmiş bilgisine dayanması.
+- Görev gereksinimleri ile aday becerileri arasında ölçülebilir bir eşleştirme mekanizmasının eksikliği.
+- Şirketlerin yüksek başvuru hacmi içinde uygun adayları hızlı ayıklayamaması.
+- Öğrencilerin profil yeterliliği tamamlanmadan başvuru yapması nedeniyle kalite düşüşü.
+
+## 5.2 Önemi
+
+Bu sorunların çözümü aşağıdaki katkıları sağlar:
+
+- Öğrenciler için daha adil ve ölçülebilir fırsat erişimi.
+- Şirketler için daha isabetli aday seçimi ve zaman tasarrufu.
+- Akademik açıdan rol tabanlı, veri odaklı ve genişlemeye uygun bir yazılım mimarisi örneği.
+
+---
+
+# 6. Amaçlar ve Hedefler (Objectives and Goals)
+
+## 6.1 Genel Amaç
+
+Öğrenci-şirket etkileşimini görev tabanlı ve beceri odaklı biçimde yöneten, çoklu rol destekli ve genişletilebilir bir web platformu geliştirmek.
+
+## 6.2 Özel Hedefler
+
+1. Öğrenci ve şirket rollerine uygun güvenli kimlik doğrulama ve yetkilendirme sağlamak.
+2. Görev oluşturma, listeleme, başvuru ve değerlendirme süreçlerini uçtan uca dijitalleştirmek.
+3. Becerilere dayalı eşleştirme ile başvuru önceliklendirmesi üretmek.
+4. Şirket tarafında karar destekleyici bir inceleme deneyimi sunmak.
+5. Gelecekte veri odaklı iyileştirmelere açık bir altyapı kurmak.
+
+## 6.3 Başarı Ölçütleri
+
+- Temel rol akışlarının hatasız çalışması.
+- Görev-başvuru döngüsünün tamamlanabilir olması.
+- Eşleştirme skorunun sistem genelinde tutarlı şekilde üretilmesi.
+- Dokümantasyon ve kod yapısının danışman denetimine uygun olması.
+
+---
+
+# 7. Kapsam ve Sınırlamalar (Scope and Limitations)
+
+## 7.1 Kapsam Dahili
+
+- Rol tabanlı kullanıcı yönetimi (Student, Company).
+- Öğrenci profil ve beceri yönetimi.
+- Şirket görev yönetimi.
+- Başvuru oluşturma ve değerlendirme.
+- Temel beceri eşleştirme ve skor üretimi.
+- Tavsiye mekanizması (recommendation) için temel altyapı.
+
+## 7.2 Kapsam Dışı / Ertelenen Konular
+
+- Gelişmiş makine öğrenmesi tabanlı öneri modeli.
+- Çok dilli arayüz ve kapsamlı uluslararasılaştırma.
+- Mobil uygulama istemcisi.
+- Gelişmiş analitik ve raporlama panelleri.
+
+## 7.3 Mevcut Sınırlamalar
+
+- Eşleştirme algoritmasının bazı modüllerde sadeleştirilmiş uygulanması.
+- Bazı karar destek bileşenlerinin kullanıcı arayüzünde henüz tamamlanmamış olması.
+- Test kapsamının geliştirme süreci ilerledikçe genişletilmesi gerekliliği.
+
+---
+
+# 8. Gereksinim Analizi (Requirements Analysis – Functional and Non-Functional Requirements)
+
+## 8.1 Fonksiyonel Gereksinimler
+
+### 8.1.1 Kimlik ve Erişim
+
+- Kullanıcılar kayıt olabilir ve giriş yapabilir.
+- Sistem rol tabanlı yetkilendirme uygular.
+- Korumalı endpointler yalnızca yetkili roller tarafından erişilir.
+
+### 8.1.2 Öğrenci İşlevleri
+
+- Profil bilgilerini görüntüleme ve güncelleme.
+- Beceri ekleme, güncelleme ve silme.
+- Görevlere başvuru oluşturma.
+- Kendi başvurularını izleme.
+
+### 8.1.3 Şirket İşlevleri
+
+- Şirket profili yönetimi.
+- Görev oluşturma, güncelleme, silme.
+- Göreve ait başvuruları görüntüleme.
+- Başvuruyu onaylama veya reddetme.
+- Öğrenciye tavsiye yazma.
+
+### 8.1.4 Eşleştirme ve Sıralama
+
+- Görev gereksinimleri ile öğrenci becerileri arasında eşleştirme.
+- Başvurularda AI uyum skorunun hesaplanması.
+- Şirket ekranında başvuruların skora göre sıralanması.
+
+## 8.2 Fonksiyonel Olmayan Gereksinimler
+
+- Güvenlik: JWT tabanlı kimlik doğrulama, rol bazlı erişim kontrolü.
+- Kullanılabilirlik: Basit ve rol odaklı kullanıcı akışları.
+- Sürdürülebilirlik: Katmanlı mimari ve modüler servis yapısı.
+- Performans: Listeleme ve sıralama işlemlerinde kabul edilebilir yanıt süreleri.
+- Genişletilebilirlik: Yeni rol, modül ve puanlama kurallarının eklenebilir olması.
+
+## 8.3 Veri ve Doğrulama Gereksinimleri
+
+- Zorunlu alanlar için sunucu tarafı doğrulama.
+- Profil tamamlama kriterleri sağlanmadan kritik işlemlerin engellenmesi.
+- Tutarlılık için ilişkisel veri modelinin korunması.
+
+---
+
+# 9. Sistem Tasarımı ve Mimarisi (System Design and Architecture)
+
+## 9.1 Genel Mimari
+
+Sistem, monorepo yaklaşımıyla istemci ve sunucu katmanlarına ayrılmıştır:
+
+- Ön yüz: Next.js tabanlı web uygulaması.
+- Arka uç: Express tabanlı REST API.
+- Veri katmanı: PostgreSQL + Prisma ORM.
+
+[Sistem Mimarisi Diyagramı burada yer alacak]
+
+## 9.2 Katmanlı Tasarım
+
+### 9.2.1 Arka Uç Katmanları
+
+- Routes: Endpoint ve middleware zinciri.
+- Controllers: İstek-karşılama ve iş akışı yönlendirme.
+- Services: İş kuralları ve veri erişim koordinasyonu.
+- Prisma katmanı: Kalıcı veri işlemleri.
+
+### 9.2.2 Ön Yüz Katmanları
+
+- Sayfa katmanı (App Router).
+- Ortak UI bileşenleri.
+- Servis katmanı ile API istemcisi.
+- Durum yönetimi ve kullanıcı geri bildirim mekanizmaları.
+
+## 9.3 Veri Modeli Özeti
+
+Temel varlıklar:
+
+- User
+- StudentProfile
+- CompanyProfile
+- Task
+- Skill
+- StudentSkill
+- TaskSkill
+- Submission
+- Review
+- Recommendation
+- Badge ve AwardedBadge
+
+[ER Diyagramı burada yer alacak]
+
+## 9.4 Güvenlik Tasarımı
+
+- JWT token doğrulaması.
+- Rol tabanlı erişim kısıtları.
+- Sunucu tarafı doğrulama ve merkezi hata yönetimi.
+
+[Yetkilendirme Akış Diyagramı burada yer alacak]
+
+---
+
+# 10. Kullanılan Teknolojiler ve Araçlar (Technologies and Tools / Tech Stack)
+
+## 10.1 Ön Yüz Teknolojileri
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- React Hook Form
+- Zod
+
+## 10.2 Arka Uç Teknolojileri
+
+- Node.js
+- Express
+- TypeScript
+- Prisma ORM
+- PostgreSQL
+- JWT tabanlı kimlik yönetimi
+
+## 10.3 Geliştirme Araçları
+
+- Git ve GitHub
+- Postman
+- ESLint
+- Nodemon
+
+## 10.4 Teknoloji Seçim Gerekçesi
+
+| Teknoloji | Seçim Gerekçesi |
+|---|---|
+| Next.js | Bileşen tabanlı yapı, modern yönlendirme, üretim olgunluğu |
+| Express | Hafif, esnek ve REST geliştirmeye uygun sunucu çatısı |
+| Prisma | Tip güvenli ORM ve hızlı geliştirme avantajı |
+| PostgreSQL | Güçlü ilişkisel modelleme ve veri bütünlüğü |
+| TypeScript | Tip güvenliği, bakım kolaylığı ve hata azaltma |
+
+---
+
+# 11. Kullanıcı Rolleri ve Özellikler (User Roles and Features – current and planned)
+
+## 11.1 Student Rolü
+
+### Mevcut Özellikler
+
+- Profil oluşturma ve güncelleme
+- Beceri yönetimi
+- Göreve başvuru oluşturma
+- Başvuru geçmişini görüntüleme
+
+### Planlanan Özellikler
+
+- Eşleşme nedenini açıklayan detay paneli
+- Profil güçlendirme önerileri
+- Başvuru kalite puanı geri bildirimi
+
+## 11.2 Company Rolü
+
+### Mevcut Özellikler
+
+- Görev oluşturma ve yönetme
+- Başvuru listesini görüntüleme
+- AI uyum skoruna göre sıralama
+- Başvuru onay/reddetme
+
+### Planlanan Özellikler
+
+- Eşleştirme açıklama modali (skill gap, zorunlu beceri eksikleri)
+- Karar destekli gelişmiş aday inceleme akışı
+- Onay sonrası entegre tavsiye oluşturma deneyimi
+
+## 11.3 Admin Rolü
+
+### Mevcut Durum
+
+- Arayüzde rol zemini mevcuttur.
+- Tüm yönetim senaryoları henüz tamamlanmamıştır.
+
+### Planlanan Özellikler
+
+- Kullanıcı ve içerik denetimi
+- Sistem ayarları ve raporlama
+- Moderasyon araçları
+
+---
+
+# 12. Mevcut Geliştirme Durumu ve İlerleme (Current Development Status and Progress)
+
+## 12.1 Tamamlanan Ana Bileşenler
+
+- Kimlik doğrulama ve rol tabanlı koruma
+- Öğrenci ve şirket profil yönetimi
+- Görev yaşam döngüsü (oluşturma, listeleme, güncelleme, silme)
+- Başvuru oluşturma ve temel değerlendirme
+- AI uyum skorunun başvuruya yansıtılması
+- Temel teknik dokümantasyon ve viki altyapısı
+
+## 12.2 Devam Eden Bileşenler
+
+- Eşleştirme modülünün tüm uçlarda tek motorla tutarlı hale getirilmesi
+- Şirket tarafı karar destek modali
+- Tavsiye akışının onay sürecine daha sıkı entegrasyonu
+
+## 12.3 Teknik Borç ve İyileştirme Alanları
+
+- Eşleştirme hesabında tekrar eden kodun merkezileştirilmesi
+- Test kapsamının artırılması
+- Hata mesajlarının rol ve senaryo bazında standartlaştırılması
+
+## 12.4 İlerleme Özeti
+
+| Alan | Durum | Not |
+|---|---|---|
+| Kimlik ve Yetkilendirme | Büyük ölçüde tamamlandı | Üretim sertleştirmesi devam ediyor |
+| Görev Yönetimi | Tamamlandı | İyileştirme ve UX düzenlemeleri açık |
+| Başvuru Yönetimi | Tamamlandı | Karar destek katmanı güçlendiriliyor |
+| Eşleştirme Modülü | Kısmen tamamlandı | Tutarlılık ve açıklanabilirlik çalışmaları sürüyor |
+| Akademik Dokümantasyon | İlerledi | Yol haritası odaklı güncellemeler yapılacak |
+
+---
+
+# 13. Gelecek Çalışmalar ve Yol Haritası (Future Work and Roadmap)
+
+## 13.1 Kısa Vadeli Hedefler (1–3 Hafta)
+
+1. Eşleştirme hesaplamasını tek servis altında toplamak.
+2. Şirket başvuru ekranına eşleştirme açıklama modali eklemek.
+3. AI skorunu etkileyen metrikleri görünür ve doğrulanabilir yapmak.
+4. En kritik akışlar için birim ve entegrasyon testlerini artırmak.
+
+## 13.2 Orta Vadeli Hedefler (1–2 Ay)
+
+1. Tavsiye sürecini onay akışıyla bütünleştirmek.
+2. Öğrenci tarafında profil iyileştirme öneri sistemi geliştirmek.
+3. Yönetim (admin) modülünü temel denetim işlevleriyle etkinleştirmek.
+
+## 13.3 Uzun Vadeli Hedefler
+
+1. Veri odaklı gelişmiş öneri/eşleştirme modeli.
+2. Ölçeklenebilirlik için performans optimizasyonları.
+3. Akademik çıktı olarak karşılaştırmalı metrik analizi ve sonuç raporlaması.
+
+## 13.4 Yol Haritası Tablosu
+
+| Dönem | Hedef | Beklenen Çıktı |
+|---|---|---|
+| Sprint 1 | Eşleştirme motoru birleştirme | Tutarlı skor üretimi |
+| Sprint 2 | Şirket inceleme modali | Açıklanabilir karar desteği |
+| Sprint 3 | Test ve kalite iyileştirme | Daha güvenilir sürüm |
+| Sprint 4 | Admin ve raporlama temeli | Genişletilebilir yönetim altyapısı |
+
+---
+
+# 14. Sonuç (Conclusion)
+
+Sinerji projesi, öğrenci-şirket etkileşimini görev ve beceri odaklı bir çerçevede ele alan, akademik değerlendirmeye uygun teknik temeller üzerine kurulmuş bir platformdur. Mevcut geliştirme düzeyi; temel işlevlerin çalışır durumda olduğunu, kritik modüllerin önemli ölçüde tamamlandığını ve kalan geliştirmelerin net bir yol haritasıyla planlandığını göstermektedir.
+
+Projenin halen aktif geliştirme aşamasında olması, bu raporu aynı zamanda canlı bir ilerleme belgesi haline getirmektedir. Özellikle eşleştirme modülünün açıklanabilir ve tutarlı hale getirilmesiyle birlikte sistemin hem teknik doğruluğu hem de karar destek değeri belirgin biçimde artacaktır.
+
+Bu kapsamda Sinerji, lisans bitirme projesi bağlamında hem uygulanabilir bir yazılım ürünü hem de akademik açıdan değerlendirilebilir bir mühendislik çıktısı sunmaktadır.
+
+---
+
+# 15. Kaynakça (References)
+
+1. Sommerville, I. Software Engineering. Pearson.
+2. Pressman, R. S., & Maxim, B. R. Software Engineering: A Practitioner’s Approach.
+3. IEEE Std 830 ve güncel SRS dokümantasyon yaklaşımları.
+4. Next.js Resmi Dokümantasyonu. https://nextjs.org/docs
+5. Express.js Resmi Dokümantasyonu. https://expressjs.com
+6. Prisma Resmi Dokümantasyonu. https://www.prisma.io/docs
+7. PostgreSQL Resmi Dokümantasyonu. https://www.postgresql.org/docs
+8. OWASP Top 10 Güvenlik Rehberi. https://owasp.org/www-project-top-ten/

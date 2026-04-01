@@ -6,6 +6,7 @@ Bu viki, özellikle projeyi akademik açıdan değerlendirecek danışman hocam�
 
 ## İçindekiler
 
+- [Akademik Proje Raporu](Akademik-Proje-Raporu)
 - [Hızlı Başlangıç](Getting-Started)
 - [Sistem Mimarisi](Architecture)
 - [Arka Uç API Referansı](Backend-API)
