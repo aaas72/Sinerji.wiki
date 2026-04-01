@@ -1,27 +1,18 @@
 # 1. Kapak / Başlık Sayfası
 
-## Proje Adı
-Sinerji
+Proje Adı: Sinerji
 
-## Belge Türü
-Lisans Bitirme Projesi Teknik Dokümantasyon ve İlerleme Raporu
+Belge Türü: Lisans Bitirme Projesi Teknik Dokümantasyon ve İlerleme Raporu
 
-## Hazırlayan
-[Öğrenci Ad Soyad]
+Hazırlayan: [Öğrenci Ad Soyad]
 
-## Danışman
-[Danışman Ünvan Ad Soyad]
+Danışman: [Danışman Ünvan Ad Soyad]
 
-## Bölüm / Fakülte
-[Bölüm Adı] / [Fakülte Adı]
+Bölüm / Fakülte: [Bölüm Adı] / [Fakülte Adı]
 
-## Üniversite
-[Üniversite Adı]
+Üniversite: [Üniversite Adı]
 
-## Tarih
-Nisan 2026
-
----
+Tarih: Nisan 2026
 
 # 2. Özet (Abstract)
 
@@ -31,27 +22,23 @@ Bu doküman, lisans bitirme projesi kapsamında geliştirilen Sinerji platformun
 
 Proje halen aktif geliştirme aşamasındadır. Bu nedenle belge; tamamlanan işlevleri, doğrulanan mimari kararları ve henüz geliştirilmekte olan modülleri ayrıştırarak danışman değerlendirmesine açık, izlenebilir bir ilerleme görünümü sağlamayı hedefler.
 
----
-
 # 3. İçindekiler (Table of Contents)
 
-1. Kapak / Başlık Sayfası  
-2. Özet (Abstract)  
-3. İçindekiler (Table of Contents)  
-4. Giriş (Introduction)  
-5. Problem Tanımı ve Önemi (Problem Statement and Significance)  
-6. Amaçlar ve Hedefler (Objectives and Goals)  
-7. Kapsam ve Sınırlamalar (Scope and Limitations)  
-8. Gereksinim Analizi (Requirements Analysis – Functional and Non-Functional Requirements)  
-9. Sistem Tasarımı ve Mimarisi (System Design and Architecture)  
-10. Kullanılan Teknolojiler ve Araçlar (Technologies and Tools / Tech Stack)  
-11. Kullanıcı Rolleri ve Özellikler (User Roles and Features – current and planned)  
-12. Mevcut Geliştirme Durumu ve İlerleme (Current Development Status and Progress)  
-13. Gelecek Çalışmalar ve Yol Haritası (Future Work and Roadmap)  
-14. Sonuç (Conclusion)  
+1. Kapak / Başlık Sayfası
+2. Özet (Abstract)
+3. İçindekiler (Table of Contents)
+4. Giriş (Introduction)
+5. Problem Tanımı ve Önemi (Problem Statement and Significance)
+6. Amaçlar ve Hedefler (Objectives and Goals)
+7. Kapsam ve Sınırlamalar (Scope and Limitations)
+8. Gereksinim Analizi (Requirements Analysis – Functional and Non-Functional Requirements)
+9. Sistem Tasarımı ve Mimarisi (System Design and Architecture)
+10. Kullanılan Teknolojiler ve Araçlar (Technologies and Tools / Tech Stack)
+11. Kullanıcı Rolleri ve Özellikler (User Roles and Features – current and planned)
+12. Mevcut Geliştirme Durumu ve İlerleme (Current Development Status and Progress)
+13. Gelecek Çalışmalar ve Yol Haritası (Future Work and Roadmap)
+14. Sonuç (Conclusion)
 15. Kaynakça (References)
-
----
 
 # 4. Giriş (Introduction)
 
@@ -61,12 +48,10 @@ Sinerji projesi, bu boşluğu kapatmak üzere görev temelli bir etkileşim mode
 
 Bu rapor, danışman incelemesini kolaylaştıracak şekilde proje yaşam döngüsünün mevcut durumunu ve sonraki adımlarını sistematik olarak belgelendirir.
 
----
-
 # 5. Problem Tanımı ve Önemi (Problem Statement and Significance)
 
 <details>
-<summary>5.1 Problem Tanımı</summary>
+<summary>Problem Tanımı</summary>
 
 Mevcut staj ve görev eşleştirme süreçlerinde aşağıdaki temel sorunlar gözlenmektedir:
 
@@ -78,7 +63,7 @@ Mevcut staj ve görev eşleştirme süreçlerinde aşağıdaki temel sorunlar g�
 </details>
 
 <details>
-<summary>5.2 Önemi</summary>
+<summary>Önemi</summary>
 
 Bu sorunların çözümü aşağıdaki katkıları sağlar:
 
@@ -88,19 +73,17 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 
 </details>
 
----
-
 # 6. Amaçlar ve Hedefler (Objectives and Goals)
 
 <details>
-<summary>6.1 Genel Amaç</summary>
+<summary>Genel Amaç</summary>
 
 Öğrenci-şirket etkileşimini görev tabanlı ve beceri odaklı biçimde yöneten, çoklu rol destekli ve genişletilebilir bir web platformu geliştirmek.
 
 </details>
 
 <details>
-<summary>6.2 Özel Hedefler</summary>
+<summary>Özel Hedefler</summary>
 
 1. Öğrenci ve şirket rollerine uygun güvenli kimlik doğrulama ve yetkilendirme sağlamak.
 2. Görev oluşturma, listeleme, başvuru ve değerlendirme süreçlerini uçtan uca dijitalleştirmek.
@@ -111,7 +94,7 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 </details>
 
 <details>
-<summary>6.3 Başarı Ölçütleri</summary>
+<summary>Başarı Ölçütleri</summary>
 
 - Temel rol akışlarının hatasız çalışması.
 - Görev-başvuru döngüsünün tamamlanabilir olması.
@@ -120,12 +103,10 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 
 </details>
 
----
-
 # 7. Kapsam ve Sınırlamalar (Scope and Limitations)
 
 <details>
-<summary>7.1 Kapsam Dahili</summary>
+<summary>Kapsam Dahili</summary>
 
 - Rol tabanlı kullanıcı yönetimi (Student, Company).
 - Öğrenci profil ve beceri yönetimi.
@@ -137,7 +118,7 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 </details>
 
 <details>
-<summary>7.2 Kapsam Dışı / Ertelenen Konular</summary>
+<summary>Kapsam Dışı / Ertelenen Konular</summary>
 
 - Gelişmiş makine öğrenmesi tabanlı öneri modeli.
 - Çok dilli arayüz ve kapsamlı uluslararasılaştırma.
@@ -147,7 +128,7 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 </details>
 
 <details>
-<summary>7.3 Mevcut Sınırlamalar</summary>
+<summary>Mevcut Sınırlamalar</summary>
 
 - Eşleştirme algoritmasının bazı modüllerde sadeleştirilmiş uygulanması.
 - Bazı karar destek bileşenlerinin kullanıcı arayüzünde henüz tamamlanmamış olması.
@@ -155,27 +136,25 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 
 </details>
 
----
-
 # 8. Gereksinim Analizi (Requirements Analysis – Functional and Non-Functional Requirements)
 
 <details>
-<summary>8.1 Fonksiyonel Gereksinimler</summary>
+<summary>Fonksiyonel Gereksinimler</summary>
 
-### 8.1.1 Kimlik ve Erişim
+**Kimlik ve Erişim**
 
 - Kullanıcılar kayıt olabilir ve giriş yapabilir.
 - Sistem rol tabanlı yetkilendirme uygular.
 - Korumalı endpointler yalnızca yetkili roller tarafından erişilir.
 
-### 8.1.2 Öğrenci İşlevleri
+**Öğrenci İşlevleri**
 
 - Profil bilgilerini görüntüleme ve güncelleme.
 - Beceri ekleme, güncelleme ve silme.
 - Görevlere başvuru oluşturma.
 - Kendi başvurularını izleme.
 
-### 8.1.3 Şirket İşlevleri
+**Şirket İşlevleri**
 
 - Şirket profili yönetimi.
 - Görev oluşturma, güncelleme, silme.
@@ -183,7 +162,7 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 - Başvuruyu onaylama veya reddetme.
 - Öğrenciye tavsiye yazma.
 
-### 8.1.4 Eşleştirme ve Sıralama
+**Eşleştirme ve Sıralama**
 
 - Görev gereksinimleri ile öğrenci becerileri arasında eşleştirme.
 - Başvurularda AI uyum skorunun hesaplanması.
@@ -192,7 +171,7 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 </details>
 
 <details>
-<summary>8.2 Fonksiyonel Olmayan Gereksinimler</summary>
+<summary>Fonksiyonel Olmayan Gereksinimler</summary>
 
 - Güvenlik: JWT tabanlı kimlik doğrulama, rol bazlı erişim kontrolü.
 - Kullanılabilirlik: Basit ve rol odaklı kullanıcı akışları.
@@ -203,7 +182,7 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 </details>
 
 <details>
-<summary>8.3 Veri ve Doğrulama Gereksinimleri</summary>
+<summary>Veri ve Doğrulama Gereksinimleri</summary>
 
 - Zorunlu alanlar için sunucu tarafı doğrulama.
 - Profil tamamlama kriterleri sağlanmadan kritik işlemlerin engellenmesi.
@@ -211,11 +190,7 @@ Bu sorunların çözümü aşağıdaki katkıları sağlar:
 
 </details>
 
----
-
 # 9. Sistem Tasarımı ve Mimarisi (System Design and Architecture)
-
-## 9.1 Genel Mimari
 
 Sistem, monorepo yaklaşımıyla istemci ve sunucu katmanlarına ayrılmıştır:
 
@@ -223,13 +198,10 @@ Sistem, monorepo yaklaşımıyla istemci ve sunucu katmanlarına ayrılmıştır
 - Arka uç: Express tabanlı REST API.
 - Veri katmanı: PostgreSQL + Prisma ORM.
 
-<img width="2939" alt="GenelMimari3" src="https://github.com/user-attachments/assets/cc772a76-0b53-46ef-b088-29c8e79fecd0" />
-
-
-## 9.2 Katmanlı Tasarım
+[Sistem Mimarisi Diyagramı burada yer alacak]
 
 <details>
-<summary>9.2.1 Arka Uç Katmanları</summary>
+<summary>Arka Uç Katmanları</summary>
 
 - Routes: Endpoint ve middleware zinciri.
 - Controllers: İstek-karşılama ve iş akışı yönlendirme.
@@ -239,7 +211,7 @@ Sistem, monorepo yaklaşımıyla istemci ve sunucu katmanlarına ayrılmıştır
 </details>
 
 <details>
-<summary>9.2.2 Ön Yüz Katmanları</summary>
+<summary>Ön Yüz Katmanları</summary>
 
 - Sayfa katmanı (App Router).
 - Ortak UI bileşenleri.
@@ -247,8 +219,6 @@ Sistem, monorepo yaklaşımıyla istemci ve sunucu katmanlarına ayrılmıştır
 - Durum yönetimi ve kullanıcı geri bildirim mekanizmaları.
 
 </details>
-
-## 9.3 Veri Modeli Özeti
 
 Temel varlıklar:
 
@@ -268,7 +238,7 @@ Temel varlıklar:
 
 
 <details>
-<summary>9.4 Güvenlik Tasarımı</summary>
+<summary>Güvenlik Tasarımı</summary>
 
 - JWT token doğrulaması.
 - Rol tabanlı erişim kısıtları.
@@ -278,12 +248,10 @@ Temel varlıklar:
 
 [Yetkilendirme Akış Diyagramı burada yer alacak]
 
----
-
 # 10. Kullanılan Teknolojiler ve Araçlar (Technologies and Tools / Tech Stack)
 
 <details>
-<summary>10.1 Ön Yüz Teknolojileri</summary>
+<summary>Ön Yüz Teknolojileri</summary>
 
 - Next.js
 - React
@@ -295,7 +263,7 @@ Temel varlıklar:
 </details>
 
 <details>
-<summary>10.2 Arka Uç Teknolojileri</summary>
+<summary>Arka Uç Teknolojileri</summary>
 
 - Node.js
 - Express
@@ -307,7 +275,7 @@ Temel varlıklar:
 </details>
 
 <details>
-<summary>10.3 Geliştirme Araçları</summary>
+<summary>Geliştirme Araçları</summary>
 
 - Git ve GitHub
 - Postman
@@ -317,7 +285,7 @@ Temel varlıklar:
 </details>
 
 <details>
-<summary>10.4 Teknoloji Seçim Gerekçesi</summary>
+<summary>Teknoloji Seçim Gerekçesi</summary>
 
 | Teknoloji | Seçim Gerekçesi |
 |---|---|
@@ -329,21 +297,19 @@ Temel varlıklar:
 
 </details>
 
----
-
 # 11. Kullanıcı Rolleri ve Özellikler (User Roles and Features – current and planned)
 
 <details>
-<summary>11.1 Student Rolü</summary>
+<summary>Student Rolü</summary>
 
-### Mevcut Özellikler
+**Mevcut Özellikler**
 
 - Profil oluşturma ve güncelleme
 - Beceri yönetimi
 - Göreve başvuru oluşturma
 - Başvuru geçmişini görüntüleme
 
-### Planlanan Özellikler
+**Planlanan Özellikler**
 
 - Eşleşme nedenini açıklayan detay paneli
 - Profil güçlendirme önerileri
@@ -352,16 +318,16 @@ Temel varlıklar:
 </details>
 
 <details>
-<summary>11.2 Company Rolü</summary>
+<summary>Company Rolü</summary>
 
-### Mevcut Özellikler
+**Mevcut Özellikler**
 
 - Görev oluşturma ve yönetme
 - Başvuru listesini görüntüleme
 - AI uyum skoruna göre sıralama
 - Başvuru onay/reddetme
 
-### Planlanan Özellikler
+**Planlanan Özellikler**
 
 - Eşleştirme açıklama modali (skill gap, zorunlu beceri eksikleri)
 - Karar destekli gelişmiş aday inceleme akışı
@@ -370,14 +336,14 @@ Temel varlıklar:
 </details>
 
 <details>
-<summary>11.3 Admin Rolü</summary>
+<summary>Admin Rolü</summary>
 
-### Mevcut Durum
+**Mevcut Durum**
 
 - Arayüzde rol zemini mevcuttur.
 - Tüm yönetim senaryoları henüz tamamlanmamıştır.
 
-### Planlanan Özellikler
+**Planlanan Özellikler**
 
 - Kullanıcı ve içerik denetimi
 - Sistem ayarları ve raporlama
@@ -385,12 +351,10 @@ Temel varlıklar:
 
 </details>
 
----
-
 # 12. Mevcut Geliştirme Durumu ve İlerleme (Current Development Status and Progress)
 
 <details>
-<summary>12.1 Tamamlanan Ana Bileşenler</summary>
+<summary>Tamamlanan Ana Bileşenler</summary>
 
 - Kimlik doğrulama ve rol tabanlı koruma
 - Öğrenci ve şirket profil yönetimi
@@ -402,7 +366,7 @@ Temel varlıklar:
 </details>
 
 <details>
-<summary>12.2 Devam Eden Bileşenler</summary>
+<summary>Devam Eden Bileşenler</summary>
 
 - Eşleştirme modülünün tüm uçlarda tek motorla tutarlı hale getirilmesi
 - Şirket tarafı karar destek modali
@@ -411,7 +375,7 @@ Temel varlıklar:
 </details>
 
 <details>
-<summary>12.3 Teknik Borç ve İyileştirme Alanları</summary>
+<summary>Teknik Borç ve İyileştirme Alanları</summary>
 
 - Eşleştirme hesabında tekrar eden kodun merkezileştirilmesi
 - Test kapsamının artırılması
@@ -420,7 +384,7 @@ Temel varlıklar:
 </details>
 
 <details>
-<summary>12.4 İlerleme Özeti</summary>
+<summary>İlerleme Özeti</summary>
 
 | Alan | Durum | Not |
 |---|---|---|
@@ -432,12 +396,10 @@ Temel varlıklar:
 
 </details>
 
----
-
 # 13. Gelecek Çalışmalar ve Yol Haritası (Future Work and Roadmap)
 
 <details>
-<summary>13.1 Kısa Vadeli Hedefler (1–3 Hafta)</summary>
+<summary>Kısa Vadeli Hedefler (1–3 Hafta)</summary>
 
 1. Eşleştirme hesaplamasını tek servis altında toplamak.
 2. Şirket başvuru ekranına eşleştirme açıklama modali eklemek.
@@ -447,7 +409,7 @@ Temel varlıklar:
 </details>
 
 <details>
-<summary>13.2 Orta Vadeli Hedefler (1–2 Ay)</summary>
+<summary>Orta Vadeli Hedefler (1–2 Ay)</summary>
 
 1. Tavsiye sürecini onay akışıyla bütünleştirmek.
 2. Öğrenci tarafında profil iyileştirme öneri sistemi geliştirmek.
@@ -456,7 +418,7 @@ Temel varlıklar:
 </details>
 
 <details>
-<summary>13.3 Uzun Vadeli Hedefler</summary>
+<summary>Uzun Vadeli Hedefler</summary>
 
 1. Veri odaklı gelişmiş öneri/eşleştirme modeli.
 2. Ölçeklenebilirlik için performans optimizasyonları.
@@ -465,7 +427,7 @@ Temel varlıklar:
 </details>
 
 <details>
-<summary>13.4 Yol Haritası Tablosu</summary>
+<summary>Yol Haritası Tablosu</summary>
 
 | Dönem | Hedef | Beklenen Çıktı |
 |---|---|---|
@@ -476,8 +438,6 @@ Temel varlıklar:
 
 </details>
 
----
-
 # 14. Sonuç (Conclusion)
 
 Sinerji projesi, öğrenci-şirket etkileşimini görev ve beceri odaklı bir çerçevede ele alan, akademik değerlendirmeye uygun teknik temeller üzerine kurulmuş bir platformdur. Mevcut geliştirme düzeyi; temel işlevlerin çalışır durumda olduğunu, kritik modüllerin önemli ölçüde tamamlandığını ve kalan geliştirmelerin net bir yol haritasıyla planlandığını göstermektedir.
@@ -485,8 +445,6 @@ Sinerji projesi, öğrenci-şirket etkileşimini görev ve beceri odaklı bir ç
 Projenin halen aktif geliştirme aşamasında olması, bu raporu aynı zamanda canlı bir ilerleme belgesi haline getirmektedir. Özellikle eşleştirme modülünün açıklanabilir ve tutarlı hale getirilmesiyle birlikte sistemin hem teknik doğruluğu hem de karar destek değeri belirgin biçimde artacaktır.
 
 Bu kapsamda Sinerji, lisans bitirme projesi bağlamında hem uygulanabilir bir yazılım ürünü hem de akademik açıdan değerlendirilebilir bir mühendislik çıktısı sunmaktadır.
-
----
 
 # 15. Kaynakça (References)
 
