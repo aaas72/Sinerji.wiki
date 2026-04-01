@@ -264,7 +264,8 @@ Temel varlıklar:
 - Recommendation
 - Badge ve AwardedBadge
 
-[ER Diyagramı burada yer alacak]
+<img width="2709"  alt="Detaylı Veritabanı Şeması Tasarımı" src="https://github.com/user-attachments/assets/39a0a183-3eba-46e6-a95d-f28bcb86cc14" />
+
 
 <details>
 <summary>9.4 Güvenlik Tasarımı</summary>
