@@ -221,6 +221,20 @@ Sistem, monorepo yaklaşımıyla istemci ve sunucu katmanlarına ayrılmıştır
 
 </details>
 
+<details>
+<summary>Eşleştirme ve Karar Destek Modali</summary>
+
+Eşleştirme modali, sistem mimarisinin karar destek katmanının kullanıcıya açılan yüzünü temsil eder. Bu modül;
+
+- Öğrenci becerileri ile görev gereksinimlerini karşılaştırır.
+- Eşleşme oranını ve eksik yetenekleri görünür hale getirir.
+- Şirket tarafında başvuru değerlendirme kararını destekler.
+- Gerektiğinde tavsiye (recommendation) akışına bağlanabilir.
+
+Bu bileşen, sadece görsel bir arayüz değil; aynı zamanda eşleştirme motorundan gelen analitik sonuçların sunulduğu işlevsel bir mimari elemandır.
+
+</details>
+
 Temel varlıklar:
 
 - User
@@ -235,8 +249,7 @@ Temel varlıklar:
 - Recommendation
 - Badge ve AwardedBadge
 
-<img width="2709"  alt="Detaylı Veritabanı Şeması Tasarımı" src="https://github.com/user-attachments/assets/39a0a183-3eba-46e6-a95d-f28bcb86cc14" />
-
+[ER Diyagramı burada yer alacak]
 
 <details>
 <summary>Güvenlik Tasarımı</summary>
