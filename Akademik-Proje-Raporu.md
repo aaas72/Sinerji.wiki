@@ -259,7 +259,7 @@ Temel varlıklar:
 
 </details>
 
-<img src="./assets/auth/Auth-Flow.png" alt="Yetkilendirme Akış Diyagramı" width="800">
+<img src="assets/auth/Auth-Flow.png" alt="Yetkilendirme Akış Diyagramı" width="800">
 
 # 10. Kullanılan Teknolojiler ve Araçlar (Technologies and Tools / Tech Stack)
 
