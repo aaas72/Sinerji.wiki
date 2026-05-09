@@ -90,5 +90,4 @@ Bu grup token ile korunur.
 ## Postman Koleksiyonu
 
 Test amaçlı hazır koleksiyon dosyası:
-
 - server/docs/postman_collection.json
