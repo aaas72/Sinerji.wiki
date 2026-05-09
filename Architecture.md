@@ -10,12 +10,25 @@ Sinerji, istemci ve sunucu sorumluluklarını birbirinden ayıran monorepo yakla
 
 ## İstek Yaşam Döngüsü
 
+### Genel Sistem Mimarisi
+
+<img src="assets/architecture/architecture-overview.png" alt="Genel Sistem Mimarisi" width="800">
+
 1. Kullanıcı ön yüzde etkileşim başlatır.
 2. Ön yüz, yapılandırılmış API adresi üzerinden arka uca istek gönderir.
 3. Sunucu, isteği güvenlik ve kimlik doğrulama middleware katmanlarından geçirir.
 4. Controller katmanı iş kurallarını uygular.
 5. Prisma üzerinden PostgreSQL ile veri erişimi gerçekleştirilir.
 6. Sonuç istemciye standartlaştırılmış yanıt olarak döner.
+
+### Veritabanı Varlık İlişki Diyagramı (ERD)
+
+<img src="assets/erd/erd-diagram.png" alt="Veritabanı ERD" width="800">
+
+### Yetkilendirme Akış Diyagramı
+
+<img src="assets/auth/authorization-flow.png" alt="Yetkilendirme Akışı" width="800">
+
 
 ## Arka Uç Katmanları
 

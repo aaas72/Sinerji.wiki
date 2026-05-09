@@ -198,7 +198,7 @@ Sistem, monorepo yaklaşımıyla istemci ve sunucu katmanlarına ayrılmıştır
 - Arka uç: Express tabanlı REST API.
 - Veri katmanı: PostgreSQL + Prisma ORM.
 
-[Sistem Mimarisi Diyagramı burada yer alacak]
+<img src="assets/architecture/architecture-overview.png" alt="Sistem Mimarisi Diyagramı" width="800">
 
 <details>
 <summary>Arka Uç Katmanları</summary>
@@ -248,7 +248,7 @@ Temel varlıklar:
 - Recommendation
 - Badge ve AwardedBadge
 
-[ER Diyagramı burada yer alacak]
+<img src="assets/erd/erd-diagram.png" alt="ER Diyagramı" width="800">
 
 <details>
 <summary>Güvenlik Tasarımı</summary>
@@ -259,7 +259,7 @@ Temel varlıklar:
 
 </details>
 
-[Yetkilendirme Akış Diyagramı burada yer alacak]
+<img src="assets/auth/authorization-flow.png" alt="Yetkilendirme Akış Diyagramı" width="800">
 
 # 10. Kullanılan Teknolojiler ve Araçlar (Technologies and Tools / Tech Stack)
 
