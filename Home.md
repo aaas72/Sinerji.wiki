@@ -16,20 +16,24 @@ Bu viki, özellikle projeyi akademik açıdan değerlendirecek danışman hocam�
 
 ## Projenin Kısa Tanımı
 
-Sinerji; öğrenciler ile şirketleri gerçek görevler üzerinden bir araya getiren, rol tabanlı erişim ve beceri odaklı eşleştirme yaklaşımı içeren bir yazılım ekosistemidir.
+Sinerji; öğrenciler ile şirketleri gerçek görevler üzerinden bir araya getiren, rol tabanlı erişim ve hibrit yapay zeka eşleştirme algoritması (AI Matching) içeren bir yazılım ekosistemidir.
 
 Temel teknik yapı:
 
-- `client/`: Next.js, React ve TypeScript tabanlı kullanıcı arayüzü
-- `server/`: Express, TypeScript ve Prisma tabanlı servis katmanı
+- `client/`: Next.js 16, React 19 ve TypeScript tabanlı kullanıcı arayüzü
+- `server/`: Express, TypeScript ve Prisma tabanlı ana servis katmanı
+- `microservices/`: e-Devlet doğrulama (Puppeteer), Escrow ödeme yönetimi (Iyzico) ve AI eşleştirme motoru için bağımsız servisler.
 - `tests/`: Ayrı test dosyaları
-- Veritabanı: PostgreSQL
+- **Veritabanı:** PostgreSQL
+- **Gerçek Zamanlı İletişim:** Socket.io
+- **Otomasyon:** Süresi dolan görevleri iptal eden Cron servisleri
 
 ## Akademik İnceleme Kapsamı
 
 Bu dokümantasyon aşağıdaki başlıklarda değerlendirme yapılmasını kolaylaştırır:
 
-- Yazılım mimarisi ve katmanlı yapı tutarlılığı
-- Rol tabanlı yetkilendirme ve güvenlik yaklaşımı
+- Yazılım mimarisi, mikroservis entegrasyonu ve katmanlı yapı tutarlılığı
+- Rol tabanlı yetkilendirme (RBAC), JWT güvenliği ve Escrow emanet ödeme mantığı
 - Veri modelinin normalizasyonu ve ilişki kurgusu
+- Hibrit eşleştirme algoritmasının (Hard Score + Semantic NLP Score) yapısı
 - API tasarımının okunabilirlik ve sürdürülebilirlik düzeyi
